@@ -1,0 +1,42 @@
+# One place for every setting the notebooks use.
+seed: 42
+v1_state: Uttar Pradesh          # confirmed by notebook 01: most labelled kilns (30,110 boxes in 24,443 tiles)
+
+# Dataset
+hf_repo: SustainabilityLabIITGN/SentinelKilnDB
+splits: [train, val, test]
+tile_px: 128
+gsd_m: 10                        # metres per pixel
+tile_anchor: center              # is "lat,lon" in a file name the tile centre or top-left corner? check in notebook 06
+class_names: {0: cfcbk, 1: fcbk, 2: zigzag}
+  # From notebook 01: box-count ranking, the dataset page's class order (CFCBK, FCBK, Zigzag) and
+  # Punjab/Haryana being mostly class 2 all point the same way. Still confirm against the paper.
+
+# Paths (Kaggle)
+work_dir: /kaggle/working
+raw_dir: /kaggle/working/raw         # parquet download
+extract_dir: /kaggle/working/extract # all tiles as png + labels
+india_dir: /kaggle/working/india     # India-only YOLO dataset (symlinks)
+borders: data/borders/india_states_ne50m.geojson
+
+# Detector (D-6)
+model: yolo11s-obb.pt
+imgsz: 256                       # tiles are 128 px; kilns are ~10 px, so upscaling helps
+epochs: 60
+batch: 64
+patience: 15
+conf_threshold: 0.25
+dedupe_m: 60                     # tiles overlap by 30 px, so the same kiln can be found twice
+paper_baseline_map50: 0.7556     # YOLOv11L-OBB, In-Region task (T1), class-agnostic mAP50, SentinelKilnDB benchmark page
+                                 # (sustainability-lab.github.io/sentinelkilndb/benchmark.html). Their test set covers all of South Asia; ours is India only.
+
+# Outlines (SAM through ultralytics)
+sam_model: sam_b.pt
+outline_check_n: 50
+
+# Frame selection (D-7)
+pc_stac: https://planetarycomputer.microsoft.com/api/stac/v1
+frame_collection: sentinel-2-l2a
+frame_dates: 2023-11-01/2024-02-29
+frame_sample_n: 60
+frame_window_m: 200

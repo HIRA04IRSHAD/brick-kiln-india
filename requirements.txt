@@ -1,0 +1,13 @@
+# Kaggle already has torch, numpy, pandas, matplotlib, opencv, pyarrow.
+ultralytics>=8.3
+shapely>=2.0
+pyyaml
+huggingface_hub
+pyarrow
+pillow
+folium
+pystac-client
+planetary-computer
+rasterio
+pyproj
+pytest

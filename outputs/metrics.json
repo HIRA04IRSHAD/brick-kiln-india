@@ -1,0 +1,15 @@
+{
+  "model": "yolo11s-obb.pt",
+  "epochs": 60,
+  "img_size": 256,
+  "seed": 42,
+  "map50": 0.7811626251419942,
+  "map50_95": 0.41606627302626387,
+  "per_class": {
+    "cfcbk": {"map50": 0.7895329367364098, "map50_95": 0.41860765553091844},
+    "fcbk": {"map50": 0.7436098653550903, "map50_95": 0.389803612828075},
+    "zigzag": {"map50": 0.8103450733344824, "map50_95": 0.43978755071979814}
+  },
+  "paper_baseline_map50": 0.7556,
+  "note": "India test tiles only; class names confirmed"
+}

@@ -1,0 +1,9 @@
+# data and weights are never committed (size; dataset licence asks for credit, not re-hosting)
+data/*
+!data/borders/
+!data/borders/*.geojson
+*.pt
+runs/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
