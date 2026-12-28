@@ -1,7 +1,7 @@
 # Tasks: Brick Kiln Finder India
 
 ## Setup
-- [ ] Create the GitHub repo and folders from 05-trd.md (configs, notebooks, src/kilns, tests, outputs, docs)
+- [x] Create the GitHub repo and folders from 05-trd.md (configs, notebooks, src/kilns, tests, outputs, docs)
   - done when: `git log` shows the first commit and the folders exist
 - [x] Add README skeleton with the credit section and citation from 02-design.md, AGPL-3.0 LICENSE, .gitignore for data/ and weights
   - done when: README shows the SentinelKilnDB citation and `git status` ignores data/
