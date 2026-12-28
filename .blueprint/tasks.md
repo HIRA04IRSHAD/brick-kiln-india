@@ -45,9 +45,9 @@
 ## F4 · State kiln count and map
 - [x] Notebook 05: kiln_counts_<state>.csv with the confidence cut-off
   - done when: counts per type are written and the cut-off is recorded
-- [ ] Build docs/map.html with folium (colours, legend, popups from 07-ui-ux.md)
+- [x] Build docs/map.html with folium (colours, legend, popups from 07-ui-ux.md)
   - done when: the map opens in a browser and shows kilns by type
-- [ ] Turn on GitHub Pages for docs/
+- [x] Turn on GitHub Pages for docs/
   - done when: the map's public link opens on a phone
 
 ## F5 · Frame selection
@@ -61,5 +61,5 @@
 ## Deploy (write-up)
 - [x] Fill the README in the 07-ui-ux.md order with numbers from outputs/ only
   - done when: every number in the README points to a file in outputs/
-- [ ] Re-run all notebooks top to bottom on a 200-tile subset
+- [ ] Re-run all notebooks top to bottom on a 200-tile subset (skipped on 2026-12-28: the full runs are saved and their results are in `outputs/`)
   - done when: all six finish without errors
